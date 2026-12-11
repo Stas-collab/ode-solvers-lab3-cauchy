@@ -1,0 +1,14 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><title>ЛР3 ОДУ — варіант 19</title>
+<style>body{font-family:sans-serif;max-width:1000px;margin:auto;padding:10px}label{margin-right:8px;white-space:nowrap}
+input{width:70px}#f,#ex{width:120px}table{border-collapse:collapse;margin:8px 0}td,th{border:1px solid #ccc;padding:3px 8px;font-size:13px}
+canvas{border:1px solid #ddd;width:100%;margin-top:6px}#msg{color:#b91c1c}.row{margin:6px 0}</style></head><body>
+<h2>Задача Коші: Ейлер, Хойн, Рунге–Кутта 4 — варіант 19</h2>
+<div class="row"><label>Задача <select id="task"><option value="variant">Варіант 19: y′ = √y</option><option value="stiff">Стійкість: y′ = −20y</option><option value="custom">Власна</option></select></label>
+<label>f(x,y) = <input id="f"></label><label>x₀ <input id="x0"></label><label>y₀ <input id="y0"></label><label>b <input id="xEnd"></label><label>точний y(x) <input id="ex"></label></div>
+<div class="row"><label>n <select id="n"><option>5</option><option>10</option><option>20</option></select></label>
+<label>Метод <select id="method"></select></label>
+<button id="run">Розв'язати</button> <button id="anim">Анімація</button> <button id="csv">Експорт CSV</button> <span id="step"></span></div>
+<p id="msg"></p><table id="table"></table>
+<canvas id="sol" width="900" height="330"></canvas><canvas id="err" width="900" height="260"></canvas>
+<h3>Бонус: модель «хижак–жертва»</h3><canvas id="lv" width="900" height="260"></canvas><canvas id="phase" width="900" height="330"></canvas>
+<script type="module" src="js/main.js"></script></body></html>
